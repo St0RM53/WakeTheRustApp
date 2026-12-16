@@ -1,0 +1,13 @@
+/target
+*.exe
+alarmclock-data.json
+alarmclock-data.json.corrupt
+alarmclock-data.json.tmp
+crash.log
+*.log
+*-state.json
+ringing.json
+popup-action.json
+*.flag
+backups/
+designs/

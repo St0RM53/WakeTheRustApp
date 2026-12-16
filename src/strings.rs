@@ -1,0 +1,133 @@
+//! UI strings, English-only for v1.
+//! Kept in one module (instead of literals scattered through the UI) so a
+//! translation layer can be added later without touching UI code.
+
+pub const APP_NAME: &str = "WakeTheRustApp";
+pub const APP_VERSION: &str = concat!("v", env!("CARGO_PKG_VERSION"));
+pub const BUILD_DATE: &str = env!("BUILD_DATE");
+pub const AUTHOR: &str = "St0RM53";
+pub const HOMEPAGE_URL: &str = "https://github.com/St0RM53/WakeTheRustApp";
+pub const ISSUES_URL: &str = "http://github.com/St0RM53/WakeTheRustApp/issues/new";
+pub const LICENSE_NAME: &str = "AGPL-3.0";
+pub const RELEASES_URL: &str = "https://github.com/St0RM53/WakeTheRustApp/releases";
+pub const COPY_LINK: &str = "Copy link";
+pub const COPY_DEBUG_INFO: &str = "Copy debug info";
+pub const OPEN_DATA_FOLDER: &str = "Open data folder";
+pub const DEBUG_COPIED: &str = "Debug info copied";
+pub const BUILT_WITH: &str = "Built with Rust + egui/eframe, rodio, tray-icon, chrono and serde.";
+pub const ACTIVATE: &str = "Activate";
+pub const ACTIVATED: &str = "Activated";
+pub const ADD: &str = "Add";
+pub const EDIT: &str = "Edit";
+pub const CLONE: &str = "Clone";
+pub const SAVE: &str = "Save";
+pub const CANCEL: &str = "Cancel";
+pub const ALARMS: &str = "Alarms";
+pub const PROFILES: &str = "Profiles";
+pub const COUNTDOWN: &str = "Countdown";
+pub const STOPWATCH: &str = "Stopwatch";
+pub const SETTINGS: &str = "Settings";
+pub const LABEL: &str = "Label";
+pub const TIME: &str = "Time";
+pub const GROUP: &str = "Group";
+pub const PROFILE: &str = "Profile";
+pub const ONCE: &str = "One time";
+pub const DAILY: &str = "Daily";
+pub const WEEKLY: &str = "Weekly";
+pub const MONTHLY: &str = "Monthly";
+pub const YEARLY: &str = "Yearly";
+pub const EVERY_MINUTES: &str = "Every N minutes";
+pub const EVERY_HOURS: &str = "Every N hours";
+pub const REPEAT_DAYS: &str = "Repeat on";
+pub const DAY_OF_MONTH: &str = "Day of month";
+pub const MONTH: &str = "Month";
+pub const DAY: &str = "Day";
+pub const INTERVAL_MINUTES: &str = "Every (minutes)";
+pub const INTERVAL_HOURS: &str = "Every (hours)";
+pub const CREATE_SERIES: &str = "Create a series between two times";
+pub const SERIES_END: &str = "Series ends at";
+pub const SERIES_STEP: &str = "Every (minutes)";
+pub const NEW_GROUP: &str = "New group";
+pub const GROUP_ENABLED: &str = "Activate group";
+pub const SKIPPED: &str = "next skipped";
+pub const MISSING_SOUND: &str = "sound file missing — fallback beep will be used";
+pub const ARRANGE_BY: &str = "Sort by:";
+pub const BY_TIME: &str = "Time";
+pub const BY_LABEL: &str = "Label";
+pub const BY_NEXT: &str = "Next alarm";
+
+// Profile fields
+pub const SOUND_TYPE: &str = "Sound type";
+pub const FILE: &str = "Sound file";
+pub const FOLDER_RANDOM: &str = "Random file from folder";
+pub const PLAYLIST: &str = "Playlist (.m3u)";
+pub const PROGRAM: &str = "Run a program";
+pub const URL: &str = "Open URL / file";
+pub const SILENT: &str = "Silent (no sound)";
+pub const SYNTH_BEEP: &str = "Built-in beep (no file needed)";
+pub const VOLUME: &str = "Volume";
+pub const FORCE_VOLUME: &str = "Force Windows volume up at alarm";
+pub const FORCE_VOLUME_TO: &str = "Force volume to";
+pub const LOOP_SOUND: &str = "Loop / repeat sound until dismissed";
+pub const MAX_PLAY: &str = "Stop sound after (minutes, 0 = until dismissed)";
+pub const SNOOZE_MINUTES: &str = "Snooze (minutes)";
+pub const SHOW_MESSAGE: &str = "Show alarm popup window";
+pub const OPEN_MAIN_UI: &str = "Also open main window";
+pub const WAKE_COMPUTER: &str = "Wake computer from sleep";
+pub const TURN_MONITOR: &str = "Turn monitor on";
+pub const DUCK_OTHERS: &str = "Reduce/duck other apps volume to:";
+pub const TEST_PLAY: &str = "Test";
+pub const STOP: &str = "Stop";
+pub const NEW_PROFILE: &str = "New profile";
+pub const PROFILE_NAME: &str = "Profile name";
+pub const FALLBACK_NOTE: &str = "If the sound above is missing or corrupt, a built-in beep plays instead — the alarm never fails silently.";
+
+// Ringing window
+pub const SNOOZE: &str = "Snooze";
+pub const DISMISS: &str = "Dismiss";
+pub const ALARM_TIME_IS: &str = "Alarm time was";
+
+// Settings
+pub const TIME_FORMAT: &str = "Time format";
+pub const DATE_FORMAT: &str = "Date format";
+pub const H24: &str = "24-hour (07:00)";
+pub const H12: &str = "12-hour (7:00 AM)";
+pub const THEME_SYSTEM: &str = "Follow Windows";
+pub const RUN_AT_STARTUP: &str = "Run at Windows startup";
+pub const ALWAYS_ON_TOP: &str = "Always on top (main window)";
+pub const SINGLE_LINE: &str = "Compact view";
+pub const BACKUP: &str = "Backup / export alarms…";
+pub const RESTORE: &str = "Restore / import alarms…";
+pub const QUIT: &str = "Quit";
+pub const HIDE_TO_TRAY_HINT: &str = "Tip: closing the window hides it to the tray — your alarms keep running. Reopen it from the tray icon.";
+pub const DELETE_GROUP_Q: &str = "Delete this group and all its alarms?";
+pub const DELETE_ALL: &str = "Delete all";
+pub const DELETE_PROFILE_Q: &str = "Delete this profile? Alarms using it switch to the default profile.";
+
+// Centralized literals (countdown/stopwatch/editor/statuses/tray)
+pub const ABOUT: &str = "About";
+pub const HOURS: &str = "Hours";
+pub const MINUTES: &str = "Min";
+pub const SECONDS: &str = "Sec";
+pub const PAUSE: &str = "Pause";
+pub const RESUME: &str = "Resume";
+pub const START: &str = "Start";
+pub const LAP: &str = "Lap";
+pub const RESET: &str = "Reset";
+pub const COPY_LAPS: &str = "Copy laps";
+pub const TIMER_FINISHED: &str = "Timer finished";
+pub const TEST_ALARM: &str = "Test alarm";
+pub const TEST_STOPPED: &str = "Test stopped";
+pub const NEXT_ALARM: &str = "Next alarm";
+pub const NO_UPCOMING_ALARMS: &str = "No upcoming alarms";
+pub const SERIES_END_AFTER_START: &str = "End must be after start (same day).";
+pub const NO_FUTURE_OCCURRENCE: &str = "This schedule has no future occurrence (check the date).";
+pub const ADD_ALARM: &str = "Add alarm";
+pub const EDIT_ALARM: &str = "Edit alarm";
+pub const ALARM_UPDATED: &str = "Alarm updated";
+pub const SOUND_STOPPED_POPUP: &str = "Sound stopped (alarm popup still active)";
+pub const UNDONE: &str = "Undone";
+pub const REDONE: &str = "Redone";
+pub const TRAY_SHOW_HIDE: &str = "Show / Hide window";
+pub const TRAY_NEW_ALARM: &str = "New alarm…";
+pub const TRAY_STOP_SOUND: &str = "Stop sound";
