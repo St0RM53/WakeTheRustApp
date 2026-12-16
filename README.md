@@ -1,5 +1,10 @@
 # WakeTheRustApp
 
+
+<img width="512" height="512" alt="v3_blanket_ext_on_green2 copy" src="https://github.com/user-attachments/assets/e4fa5b30-c17b-4502-9711-349b2216ebe4" />
+
+&nbsp;
+
 A lightweight, portable alarm clock for Windows, written in Rust with egui.
 Grouped alarms, wake-up series, reusable sound/volume profiles, and a tray
 icon that keeps working while the window is closed.
