@@ -1,7 +1,9 @@
 # WakeTheRustApp
 
-
-<img width="512" height="512" alt="v3_blanket_ext_on_green2 copy" src="https://github.com/user-attachments/assets/e4fa5b30-c17b-4502-9711-349b2216ebe4" />
+<p align="center">
+  <img width="42%" alt="image" src="https://github.com/user-attachments/assets/e4fa5b30-c17b-4502-9711-349b2216ebe4" />
+  <img width="54%" alt="image" src="https://github.com/user-attachments/assets/2f884fb8-bcfd-4089-8f9f-14d138b1c8a1" />
+</p>
 
 &nbsp;
 
